@@ -1,0 +1,36 @@
+# Audio files (copyrighted raw tracks, separated WAV stems, click tracks)
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+
+# Intermediate binary caches and model weights
+.cache/
+*.npz
+*.th
+*.pt
+*.ckpt
+
+# Synthetic smoke test outputs
+data/features/*synthetic_100bpm*/
+data/stems/*synthetic_100bpm*/
+reports/figures/*synthetic_100bpm*/
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Local IDE / OS / scratch files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+AGENTS.md
+AGENTS_*.md
+commands

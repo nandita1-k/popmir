@@ -1,0 +1,27 @@
+# ---------------------------------------------------------------------------
+# MIR project - Phase 1 requirements
+# Target: Python 3.11, Windows, CPU-only.
+# ffmpeg comes from conda-forge (see README), not pip.
+# ---------------------------------------------------------------------------
+
+# --- Deep learning runtime (CPU wheels on Windows from PyPI) ---------------
+# Pinned: torchaudio >= 2.9 moved audio I/O to torchcodec, which older
+# libraries like Demucs don't expect. 2.5.1 is a stable, well-tested pair.
+torch>=2.5.1
+torchaudio>=2.5.1
+
+# --- Source separation -----------------------------------------------------
+# Demucs v4 (Hybrid Transformer Demucs, Meta). Best open-source 4/6-stem model.
+demucs==4.0.1
+
+# --- Core audio analysis ----------------------------------------------------
+librosa==0.11.0          # STFT, onsets, beat tracking, chroma, display
+soundfile>=0.12.1        # WAV/FLAC/MP3 read-write (bundles libsndfile)
+numpy>=1.26
+scipy>=1.11
+
+# --- Data / plotting / notebooks -------------------------------------------
+pandas>=2.2
+matplotlib>=3.8
+tqdm>=4.66
+ipykernel>=6.29          # lets VS Code run the "# %%" cells in notebooks/

@@ -1,0 +1,17 @@
+{
+  "song_id": "06_i_think_he_knows",
+  "source_audio": "data/raw/06 - I Think He Knows.mp3",
+  "model": "htdemucs_6s",
+  "shifts": 1,
+  "samplerate": 44100,
+  "device": "cpu",
+  "seconds": 55.8,
+  "stems": {
+    "drums": "data/stems/06_i_think_he_knows/drums.wav",
+    "bass": "data/stems/06_i_think_he_knows/bass.wav",
+    "other": "data/stems/06_i_think_he_knows/other.wav",
+    "vocals": "data/stems/06_i_think_he_knows/vocals.wav",
+    "guitar": "data/stems/06_i_think_he_knows/guitar.wav",
+    "piano": "data/stems/06_i_think_he_knows/piano.wav"
+  }
+}

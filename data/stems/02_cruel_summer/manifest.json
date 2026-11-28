@@ -1,0 +1,17 @@
+{
+  "song_id": "02_cruel_summer",
+  "source_audio": "data/raw/02 - Cruel Summer.mp3",
+  "model": "htdemucs_6s",
+  "shifts": 1,
+  "samplerate": 44100,
+  "device": "cpu",
+  "seconds": 522.2,
+  "stems": {
+    "drums": "data/stems/02_cruel_summer/drums.wav",
+    "bass": "data/stems/02_cruel_summer/bass.wav",
+    "other": "data/stems/02_cruel_summer/other.wav",
+    "vocals": "data/stems/02_cruel_summer/vocals.wav",
+    "guitar": "data/stems/02_cruel_summer/guitar.wav",
+    "piano": "data/stems/02_cruel_summer/piano.wav"
+  }
+}
